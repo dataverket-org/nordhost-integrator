@@ -21,7 +21,7 @@ COPY . .
 
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -o webhook -ldflags '-w -extldflags "-static"' ./cmd/main
 
-FROM alpine:3.22
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 # Stays root: the webhook binds to port 443 (--tls-cert-file/--tls-private-key-file),
 # which requires CAP_NET_BIND_SERVICE to bind as non-root - not worth the
