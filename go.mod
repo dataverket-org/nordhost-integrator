@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/cert-manager/cert-manager v1.21.1
 	github.com/miekg/dns v1.1.73
-	k8s.io/client-go v0.37.0
+	k8s.io/client-go v0.38.0
 )
 
 require (
